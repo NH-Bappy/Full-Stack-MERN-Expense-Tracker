@@ -1,17 +1,26 @@
-@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Atma:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Atma:wght@300;400;500;600;700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 @import "tailwindcss";
 
+/* Define custom theme variables */
 @theme {
-    --font-family: "Atma", system-ui;
+    /* Custom display font used for main text */
+    --font-display: "Atma", system-ui;
+
+    /* Add an extra-large responsive breakpoint */
     --breakpoint-3xl: 1920px;
+
+    /* Define the main brand color */
     --color-primary: #875cf5;
 }
 
+/* Customize global (base) styles */
 @layer base {
+    /* Set the default font for the whole page */
     html {
         font-family: var(--font-display);
     }
 
+    /* Set page background and prevent horizontal scroll */
     body {
         background-color: #fcfbfc;
         overflow-x: hidden;
